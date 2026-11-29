@@ -48,5 +48,8 @@ print(df.shape)
 
 # --- Exercise 7 ---
 print("--- Exercise 7 ---")
-
-
+df.to_csv("data/clean_sales.csv", index=False)
+df = pd.read_csv("data/clean_sales.csv")
+print(df.info)
+df = pd.read_csv("data/clean_sales.csv", parse_dates=["order_date"])
+print(df.info)
