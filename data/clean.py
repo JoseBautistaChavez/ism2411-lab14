@@ -34,17 +34,19 @@ print(df.dtypes)
 
 # --- Exercise 5 ---
 print("--- Exercise 5 ---")
-
+print("Duplicates:", df.duplicated().sum())
+df.drop_duplicates()
+print(df.shape)
 
 # --- Exercise 6 ---
 print("--- Exercise 6 ---")
-
+print(df.describe())
+# Some odd things I noticed are that the minimum unit_price and revenue amounts are negative,
+# the maximum quantity_sold value is 9999 (outlier), and the minimum for quantity_sold is 0.
+df = df[df["quantity_sold"] != 9999]
+print(df.shape)
 
 # --- Exercise 7 ---
 print("--- Exercise 7 ---")
-
-
-# --- Exercise 8 ---
-print("--- Exercise 8 ---")
 
 
